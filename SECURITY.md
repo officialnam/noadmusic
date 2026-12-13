@@ -12,7 +12,7 @@ The following table identifies which versions of NoAdMusic are currently receivi
 | 6.0 | ✅ Supported |
 | 5.6 - 5.9 | ✅ Supported |
 | 5.1 - 5.5 | ❌ Unsupported |
-| < 5.0 | ❌ Unsupported |
+| ≤ 5.0 | ❌ Unsupported |
 | Discontinued Releases | ❌ Unsupported |
 | Unofficial Releases | ❌ Unsupported |
 | Third-Party Modifications | ❌ Unsupported |
